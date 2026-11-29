@@ -182,7 +182,7 @@ Executa apenas consultas `SELECT` no esquema `PIXELSHOP` (`XEPDB1`) para conferi
 
 - Recursos fora do escopo: não existem carrinho de compras, checkout, pagamento, login, painel administrativo (CRUD web) nem envio real de formulário na página `contato.html`.
 - Menu C isolado: o menu interativo no terminal opera apenas em memória (limite de 100 produtos) e não altera nem lê o banco Oracle.
-- Dependências externas na parte visual: o projeto não carrega recursos visuais 100% offline. Páginas estáticas carregam imagens de `images.unsplash.com` e `img.terabyteshop.com.br`, e a fonte `Inter` vem do Google Fonts (`fonts.googleapis.com`, com fallback para fontes locais do sistema). As rotas `/produtos.html` e `/relatorio.html` não usam imagens externas, mas carregam o CSS local (`site/css/style.css`), que importa a fonte do Google Fonts (com fallback local); por isso, também não são completamente independentes da internet.
+- Dependências externas na parte visual: o projeto não carrega recursos visuais 100% offline. Páginas estáticas carregam imagens de `images.unsplash.com` e `img.terabyteshop.com.br`, e a fonte `Inter` vem do Google Fonts (`fonts.googleapis.com`, com substituição para fontes locais do sistema). As rotas `/produtos.html` e `/relatorio.html` não usam imagens externas, mas carregam o CSS local (`site/css/style.css`), que importa a fonte do Google Fonts (com fallback local); por isso, também não são completamente independentes da internet.
 - Portabilidade: a instalação e a execução foram verificadas apenas em uma máquina Windows 11 Pro; ainda não houve teste de reprodução em outro computador ou em outros sistemas operacionais.
 
 ## Equipe
